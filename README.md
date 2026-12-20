@@ -146,6 +146,6 @@ Free to use, copy, modify, and use commercially under the [MIT License](LICENSE)
 
 **Built by Rawqi — روقي**
 
-[workspace.rawqi.com](https://workspace.rawqi.com)
+[rawqi.com](https://rawqi.com)
 
 </div>
