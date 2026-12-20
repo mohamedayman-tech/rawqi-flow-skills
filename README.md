@@ -2,12 +2,12 @@
 
 # Rawqi Flow Skills
 
-### مهارات احترافية لصناعة الفيديو والتصميم باستخدام Google Flow
+### مرجع إنتاج الصور والفيديوهات باستخدام Google Flow
 
-**Professional agent skills for consistent character videos, general Flow videos, client brand identity, and social design posts.**
+**The Google Flow Image & Video Production Reference — professional agent skills, guides, templates, and QA systems.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-4-blue.svg)](#the-skills--المهارات)
+[![Skills](https://img.shields.io/badge/Skills-10-blue.svg)](#the-skills--المهارات)
 [![Arabic + English](https://img.shields.io/badge/Docs-Arabic%20%2B%20English-orange.svg)](#العربية)
 
 [English](#english) · [العربية](#العربية) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
@@ -18,7 +18,7 @@
 
 ## English
 
-**Rawqi Flow Skills** is a free, open-source collection of practical agent skills for producing better videos and designs with Google Flow, Veo, and Nano Banana.
+**Rawqi Flow Skills** is a free, open-source production reference and collection of practical agent skills for producing better images and videos with Google Flow, Veo, and Nano Banana.
 
 It is built for creators, agencies, and AI agents who need repeatable production quality — not one lucky generation. Each skill turns a brief into an approved plan, a structured prompt pack, a small trial, a quality check, and a clean delivery record.
 
@@ -30,6 +30,12 @@ It is built for creators, agencies, and AI agents who need repeatable production
 | [General Flow Videos](skills/general-flow-videos/SKILL.md) | Explainers, products, ads, stories, image-to-video, multi-shot videos | Storyboard, mode/model choice, prompt pack, credit gates, clip QA |
 | [Client Brand Identity](skills/client-brand-identity/SKILL.md) | Capturing a client's logo, colours, fonts, character, voice, rules, and platform sizes | A reusable brand profile every later task must obey |
 | [Social Design Posts](skills/social-design-posts/SKILL.md) | Posts, stories, carousels, article images, and branded design sets | Distinct concepts, exact sizes, Arabic-safe text handling, logo/footer QA |
+| [Flow Prompt Director](skills/flow-prompt-director/SKILL.md) | Turning an idea into a directed, model-ready prompt | Dramaturgy, mode/model choice, prompt anatomy, repair checks |
+| [Flow Storyboard](skills/flow-storyboard/SKILL.md) | Multi-scene stories, ads, explainers, and continuity | Shot list, keyframes, start/end frames, continuity sheet |
+| [Nano Banana Image Editing](skills/nano-banana-image-editing/SKILL.md) | Editing people, products, scenes, and branded images | Reference roles, preservation rules, before/after QA |
+| [Flow Product Videos](skills/flow-product-videos/SKILL.md) | Product demos, ads, UGC-style clips, and hero shots | Claims-safe storyboard, packshot, CTA, product QA |
+| [Arabic Text & Dialect QA](skills/arabic-text-and-dialect-qa/SKILL.md) | Arabic in-image text and spoken dialect dialogue | Word checks, pronunciation risks, verbatim QA score |
+| [Batch Production & Assembly](skills/batch-production-and-assembly/SKILL.md) | Batches, queues, budgets, resumes, and final assembly | Manifest, credit ceiling, naming, delivery record |
 
 ### How to use
 
@@ -38,6 +44,14 @@ It is built for creators, agencies, and AI agents who need repeatable production
 3. Choose **Social Design Posts** for still designs and image sets.
 4. Give the skill file to your agent, or copy the skill folder into your agent's skills directory.
 5. Approve the script, concept, model, and credit ceiling before generation. Generate a sample first, review it, then run the batch.
+
+### Reference guides
+
+- [Flow modes and models](docs/flow-modes-and-models.md) — choose Text, Frames, Ingredients, Extend, Scene Builder, Characters, or image editing.
+- [Prompt cookbook](docs/prompt-cookbook.md) — original examples by production use case.
+- [Troubleshooting](docs/troubleshooting.md) — fix identity drift, hands, pronunciation, Arabic text, logos, and credit problems.
+- [Execution options](docs/execution-options.md) — manual browser work versus optional CLI/MCP adapters, with safety gates.
+- [References](docs/references.md) — open-source projects studied and what this project learned from them.
 
 ### Production principles
 
@@ -59,19 +73,32 @@ rawqi-flow-skills/
 ├── SECURITY.md
 ├── CHANGELOG.md
 ├── LICENSE
+├── docs/
+│   ├── flow-modes-and-models.md
+│   ├── prompt-cookbook.md
+│   ├── troubleshooting.md
+│   ├── execution-options.md
+│   └── references.md
 ├── examples/
 │   ├── brand-profile.yaml
+│   ├── production-manifest.json
 │   ├── production-record.md
-│   └── prompt-pack.json
+│   ├── prompt-pack.json
+│   ├── qa-scorecard.md
+│   └── shot-list.md
+├── scripts/
+│   └── validate_skills.py
 └── skills/
     ├── consistent-talking-character-videos/
-    │   └── SKILL.md
     ├── general-flow-videos/
-    │   └── SKILL.md
     ├── client-brand-identity/
-    │   └── SKILL.md
-    └── social-design-posts/
-        └── SKILL.md
+    ├── social-design-posts/
+    ├── flow-prompt-director/
+    ├── flow-storyboard/
+    ├── nano-banana-image-editing/
+    ├── flow-product-videos/
+    ├── arabic-text-and-dialect-qa/
+    └── batch-production-and-assembly/
 ```
 
 ### Important notes
@@ -94,7 +121,7 @@ Free to use, copy, modify, and use commercially under the [MIT License](LICENSE)
 
 <div dir="rtl">
 
-**Rawqi Flow Skills** مجموعة مهارات مجانية ومفتوحة المصدر تساعد الإيجنت وصناع المحتوى والوكالات على إنتاج فيديوهات وتصميمات أفضل باستخدام Google Flow وVeo وNano Banana.
+**Rawqi Flow Skills** مرجع إنتاج مجاني ومفتوح المصدر ومجموعة مهارات عملية تساعد الإيجنت وصناع المحتوى والوكالات على إنتاج صور وفيديوهات أفضل باستخدام Google Flow وVeo وNano Banana.
 
 الفكرة مش توليد صورة أو مشهد حلو بالصدفة. الفكرة نظام إنتاج ثابت: فهم الهوية، اعتماد السكريبت أو الفكرة، تجهيز برومبتات منظمة، تجربة عينة صغيرة، فحص الجودة، وبعدين تنفيذ الدفعة وتسليمها بسجل واضح.
 
@@ -106,6 +133,12 @@ Free to use, copy, modify, and use commercially under the [MIT License](LICENSE)
 | [General Flow Videos](skills/general-flow-videos/SKILL.md) | شرح، منتج، إعلان، قصة، تحويل صورة لفيديو، مشاهد متعددة | ستوري بورد، اختيار الوضع والنموذج، حزمة برومبتات، حماية كريديت، وفحص كليبات |
 | [Client Brand Identity](skills/client-brand-identity/SKILL.md) | لوجو العميل وألوانه وخطوطه وشخصيته وصوته وممنوعاته ومقاسات المنصات | ملف هوية ثابت تلتزم به كل مهمة بعد كده |
 | [Social Design Posts](skills/social-design-posts/SKILL.md) | بوستات وستوريات وكاروسيل وصور مقالات ومجموعات تصميم | أفكار مختلفة، مقاسات دقيقة، نص عربي سليم، وفحص اللوجو والفوتر |
+| [Flow Prompt Director](skills/flow-prompt-director/SKILL.md) | تحويل الفكرة لبرومبت إخراجي جاهز للنموذج | دراما المشهد، اختيار الوضع والنموذج، بناء البرومبت وإصلاحه |
+| [Flow Storyboard](skills/flow-storyboard/SKILL.md) | قصص وإعلانات وشرح متعدد المشاهد | Shot list وفريمات بداية ونهاية واتساق |
+| [Nano Banana Image Editing](skills/nano-banana-image-editing/SKILL.md) | تعديل أشخاص ومنتجات ومشاهد وصور براند | أدوار المراجع وقواعد الحفاظ وفحص قبل/بعد |
+| [Flow Product Videos](skills/flow-product-videos/SKILL.md) | ديمو منتج وإعلان وUGC ولقطات بطلة | ستوري بورد آمن الادعاءات وPackshot وCTA |
+| [Arabic Text & Dialect QA](skills/arabic-text-and-dialect-qa/SKILL.md) | نص عربي داخل الصورة وحوار باللهجة | فحص كلمات ونطق ونص حرفي |
+| [Batch Production & Assembly](skills/batch-production-and-assembly/SKILL.md) | دفعات وطوابير وميزانيات واستكمال وتجميع | Manifest وسقف كريديت وتسمية وسجل تسليم |
 
 ### طريقة الاستخدام
 
@@ -114,6 +147,14 @@ Free to use, copy, modify, and use commercially under the [MIT License](LICENSE)
 3. اختر **Social Design Posts** للتصميمات والصور.
 4. ادي ملف المهارة للإيجنت، أو انسخ فولدر المهارة لمكان Skills عنده.
 5. اعتمد السكريبت أو الفكرة والنموذج وسقف الكريديت قبل التوليد، وجرّب عينة الأول.
+
+### أدلة المرجع
+
+- [أوضاع ونماذج Flow](docs/flow-modes-and-models.md)
+- [كتاب أمثلة البرومبتات](docs/prompt-cookbook.md)
+- [حل المشكلات](docs/troubleshooting.md)
+- [خيارات التنفيذ](docs/execution-options.md) — متصفح يدوي أو Adapter اختياري، مع بوابات أمان.
+- [المراجع](docs/references.md)
 
 ### قواعد الإنتاج
 

@@ -1,0 +1,28 @@
+{
+  "project": "Example Flow production",
+  "version": "0.2.0",
+  "brand_profile": "examples/brand-profile.yaml",
+  "execution": {
+    "method": "manual-browser-or-approved-adapter",
+    "account_profile": "named-profile",
+    "flow_project": "named-project",
+    "model": "approved-model-name",
+    "credit_ceiling_total": 100,
+    "credit_ceiling_per_item": 10,
+    "sample_first": true,
+    "approval_required_before_spend": true
+  },
+  "items": [
+    {
+      "id": "scene-01",
+      "type": "video",
+      "skill": "consistent-talking-character-videos",
+      "status": "draft",
+      "prompt_file": "prompt-pack.json",
+      "output_file": "scene-01-v1.mp4",
+      "credits_approved": 10,
+      "credits_spent": 0,
+      "qa": "pending"
+    }
+  ]
+}
