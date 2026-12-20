@@ -1,0 +1,12 @@
+# Private production data must never enter this public repository
+.env
+*.env
+*credentials*
+*secret*
+*cookies*
+profile_*/
+profiles/
+*.har
+production-records/
+client-assets/
+.DS_Store

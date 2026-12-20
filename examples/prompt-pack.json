@@ -1,0 +1,27 @@
+{
+  "project": "Example production",
+  "account_profile": "named-profile",
+  "flow_project": "named-project",
+  "model": "approved-model-name",
+  "credit_ceiling_per_scene": 10,
+  "character_block_verbatim": "Exact character description reused word for word in every scene.",
+  "style_block_verbatim": "Exact visual style description reused word for word in every scene.",
+  "scenes": [
+    {
+      "scene": 1,
+      "purpose": "Hook",
+      "dialogue_verbatim": "الحوار العربي المعتمد حرفيًا",
+      "shot": "Wide waist-up shot, character alone in frame",
+      "action": "One clear physical action that fits the line",
+      "environment": "Specific place with readable context",
+      "camera": "Slow push-in, eye-level",
+      "audio": "Saved character voice, continuous natural delivery, no pauses between sentences",
+      "constraints": [
+        "Exactly two hands",
+        "No second person",
+        "No generated logo",
+        "No on-screen text unless explicitly approved"
+      ]
+    }
+  ]
+}

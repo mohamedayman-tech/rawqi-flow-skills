@@ -1,0 +1,39 @@
+brand:
+  name: "Example Brand"
+  audience_language: "ar-EG"
+  positioning: "One clear sentence describing what the brand promises."
+
+assets:
+  official_logo: "path/to/official-logo-transparent.png"
+  logo_rules:
+    - "Use the official file unchanged."
+    - "Never redraw, recolour, stretch, or regenerate the logo."
+  fonts:
+    headline: "Font name"
+    body: "Font name"
+  colours:
+    primary: "#000000"
+    secondary: "#FFFFFF"
+    accent: "#00A86B"
+
+character:
+  name: "Saved character name"
+  reference_images: []
+  saved_voice: "Saved voice name"
+  wardrobe: "Fixed wardrobe description"
+  forbidden:
+    - "No second person in frame."
+    - "No generated logo inside generated scenes."
+
+content_rules:
+  dialect: "Egyptian Arabic"
+  claims_to_avoid: []
+  required_footer:
+    phone: "Public phone only"
+    website: "example.com"
+
+platforms:
+  instagram_post: "1080x1350 (4:5) or 1080x1080 (1:1)"
+  instagram_story: "1080x1920 (9:16)"
+  facebook_post: "1080x1350 (4:5) or 1080x1080 (1:1)"
+  youtube_thumbnail: "1280x720 (16:9)"
